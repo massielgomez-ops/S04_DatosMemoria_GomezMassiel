@@ -1,0 +1,9 @@
+<section id="contacto">
+  <h2>Recomienda una serie</h2>
+  <p>Dejanos una recomendacion y la agregamos a futuras listas.</p>
+  <input type="text" placeholder="Tu nombre" [(ngModel)]="nombre">
+  <input type="email" placeholder="Tu correo" [(ngModel)]="email">
+  <textarea placeholder="Serie recomendada y por que" [(ngModel)]="mensaje"></textarea>
+  <br><br>
+  <button (click)="enviar()">Enviar recomendacion</button>
+</section>

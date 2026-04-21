@@ -1,0 +1,24 @@
+#recomendaciones {
+  background: linear-gradient(180deg, #f7efe3, #fff7f3);
+  padding: 70px 20px;
+}
+
+#recomendaciones h2 {
+  margin-bottom: 20px;
+}
+
+.benefits-list {
+  max-width: 760px;
+  margin: auto;
+  text-align: left;
+  display: grid;
+  gap: 12px;
+}
+
+.benefit-item {
+  background: white;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border-left: 6px solid #ff6b6b;
+  box-shadow: 0 8px 24px rgba(18, 33, 56, 0.1);
+}

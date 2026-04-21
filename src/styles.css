@@ -1,1 +1,43 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(180deg, #fff8f0, #eef5ff);
+  color: #101729;
+}
+
+section {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 42px;
+  color: #f5f8ff;
+}
+
+h2 {
+  color: #10213a;
+  font-size: 34px;
+  letter-spacing: 0.4px;
+}
+
+p {
+  color: #475a78;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  background-color: #ff6b6b;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #e85959;
+  transform: translateY(-1px);
+}

@@ -1,0 +1,68 @@
+<section id="series-crud">
+  <h2>CRUD de Series</h2>
+  <p class="subtitle">Agrega, edita y elimina tus series favoritas en memoria.</p>
+
+  <form class="series-form" (ngSubmit)="guardarSerie()">
+    <div class="form-grid">
+      <input
+        type="text"
+        name="nombre"
+        [(ngModel)]="formulario.nombre"
+        placeholder="Nombre"
+        required
+      />
+
+      <input
+        type="number"
+        name="temporadas"
+        [(ngModel)]="formulario.temporadas"
+        placeholder="Temporadas"
+        min="1"
+        required
+      />
+
+      <input
+        type="text"
+        name="genero"
+        [(ngModel)]="formulario.genero"
+        placeholder="Genero"
+        required
+      />
+    </div>
+
+    <div class="actions">
+      <button type="submit">{{ editandoId !== null ? 'Actualizar' : 'Agregar' }}</button>
+      <button type="button" class="secondary" *ngIf="editandoId !== null" (click)="cancelarEdicion()">
+        Cancelar
+      </button>
+    </div>
+  </form>
+
+  <p class="editing" *ngIf="editandoId !== null">Estas editando una serie.</p>
+
+  <table *ngIf="series.length > 0; else sinSeries">
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Temporadas</th>
+        <th>Genero</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let serie of series">
+        <td>{{ serie.nombre }}</td>
+        <td>{{ serie.temporadas }}</td>
+        <td>{{ serie.genero }}</td>
+        <td class="actions-table">
+          <button type="button" class="small" (click)="editarSerie(serie.id)">Editar</button>
+          <button type="button" class="small danger" (click)="eliminarSerie(serie.id)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #sinSeries>
+    <p class="empty">No hay series registradas.</p>
+  </ng-template>
+</section>

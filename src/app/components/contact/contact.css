@@ -1,0 +1,31 @@
+section {
+  background: linear-gradient(180deg, #0f1e35, #081021);
+  color: #f7fbff;
+}
+
+section p {
+  color: #c7d7eb;
+  margin-bottom: 18px;
+}
+
+input, textarea {
+  display: block;
+  width: min(680px, 90%);
+  margin: 10px auto;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #35527a;
+  background-color: white;
+}
+
+textarea {
+  height: 100px;
+}
+
+button {
+  background: #ff9259;
+}
+
+button:hover {
+  background: #ff7e3f;
+}
